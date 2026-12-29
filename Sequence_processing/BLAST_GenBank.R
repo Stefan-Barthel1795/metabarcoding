@@ -16,10 +16,7 @@
 # install.packages("devtools")
 # # install the current version of metablastr on your system
 # devtools::install_github("drostlab/metablastr", build_vignettes = TRUE, dependencies = TRUE)
-# 
 
-
-#citation("taxonomizr")
 
 
 library(dada2)
